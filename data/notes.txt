@@ -1,0 +1,9 @@
+What do I want to measure?
+
+###TEMPERATURE###
+"DT32" Number of days with minimum temp <= 32f
+"DX70" Number of days with maximum temp >= 70f
+"DX90" Number of days with maximum temp >= 70f
+"EMNT" Extreme minimum temperature for the year
+"EMXT" Extreme maximum temperature for the year
+"TAVG" Average annual temperature. 
